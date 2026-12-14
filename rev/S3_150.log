@@ -1,0 +1,3 @@
+S3 escs_1b      TRUE-SCORE: emp_sd 0.0809 brr_se 0.0755 ratio 0.93 bias +0.000 | PV: emp_sd 0.0684 sqrtUb 0.0766 sqrt(1.2B) 0.0543 se 0.0939 ratio 1.37 bias +0.001
+S3 escs_L2      TRUE-SCORE: emp_sd 0.0701 brr_se 0.0660 ratio 0.94 bias +0.003 | PV: emp_sd 0.0621 sqrtUb 0.0655 sqrt(1.2B) 0.0474 se 0.0809 ratio 1.30 bias -0.006
+S3 contr_ESCS   TRUE-SCORE: emp_sd 0.1044 brr_se 0.0961 ratio 0.92 bias -0.003 | PV: emp_sd 0.0877 sqrtUb 0.0953 sqrt(1.2B) 0.0726 se 0.1198 ratio 1.37 bias +0.007

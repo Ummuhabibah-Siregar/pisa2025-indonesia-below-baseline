@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software release."
+title: "Not All Students Below the Mathematics Baseline Are the Same: analysis code for PISA 2025 Indonesia"
+version: 2.0.0
+license: MIT
+type: software
+authors:
+  - name: "Anonymised for peer review"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+    description: "Zenodo archive of release v2.0.0 (to be added)"
