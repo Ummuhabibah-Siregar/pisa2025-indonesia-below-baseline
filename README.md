@@ -5,7 +5,7 @@ Every number in the manuscript and in Additional file 1 comes from this release.
 
 * Code release: v2.0.0. Analysis protocol: SAP v1.3 with amendments AM1–AM9 (`protocol/`).
 * Data: PISA 2025 public-use files (cycle 25MS), released by the OECD on 8 September 2026.
-* Archived copy: Zenodo, DOI `10.5281/zenodo.XXXXXXX` (to be added after the GitHub release).
+* Archived copy of this release: Zenodo, https://doi.org/10.5281/zenodo.25366507
 
 ## Data
 

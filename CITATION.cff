@@ -8,5 +8,5 @@ authors:
   - name: "Anonymised for peer review"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.XXXXXXX"
-    description: "Zenodo archive of release v2.0.0 (to be added)"
+    value: "10.5281/zenodo.25366507"
+    description: "Zenodo archive of release v2.0.0"
